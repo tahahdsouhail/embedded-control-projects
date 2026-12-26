@@ -10,6 +10,8 @@ The [Arduino sketch](arduino/sketch_feb8a/sketch_feb8a.ino) configures one PCA96
 
 The schematic records the original circuit design. Check the driver’s pulse-count units, power supply and each servo’s travel limits before adapting the sketch to hardware.
 
+The [AVM Electronics project](https://github.com/tahahdsouhail/vending-machine-electronics) places this servo test alongside my two circuit drawings for shelf selection and inventory sensing.
+
 ## Two-door state machine
 
 The [Verilog module](verilog/SAS.v) models each door with closed, opening, open and closing states. Inputs include the request, access code and end-of-travel indications. Indicators blink while a door moves.
